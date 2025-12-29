@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce- Simple Version</title>
+<link rel="stylesheet" href="style/style.css">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">
+        <i class="fas fa-shopping-bag"></i> Shop
+      </div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Search for products..." />
+        <select>
+          <option>All Categories</option>
+          <option>Category 1</option>
+          <option>Category 2</option>
+        </select>
+        <button><i class="fas fa-search"></i></button>
+      </div>
+
+      <div class="icons">
+             <a href="#"><i class="fas fa-random"></i></a>
+             <a href="#"><i class="fas fa-heart"></i></a>
+             <a href="#">
+             
+             <a href="cart.html">
+              <i class="fas fa-shopping-cart"></i>
+             <span class="cart-badge">0</span>
+                  </a>
+             </a>
+</div>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Single Page</a></li>
+        <li class="dropdown">
+          <a href="#">Pages ▼</a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Bestseller</a></li>
+            <li><a href="#">Cart</a></li>
+            <li><a href="#">Checkout</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="call">
+        <i class="fa fa-mobile-alt"></i> +0123 456 7890
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-slide active">
+      <div class="hero-text">
+        <h4>Save Up To $400</h4>
+        <h1>On Selected Laptops & Smartphones</h1>
+        <p>Terms and Conditions Apply</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+      <img src="Media/image copy.png" alt="Laptop">
+    </div>
+
+    <div class="hero-slide">
+      <div class="hero-text">
+        <h4>Special Offer $200 Off</h4>
+        <h1>On New Smart Devices</h1>
+        <p>Get yours today!</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+      <img src="Media/image copy 2.png" alt="Phone">
+    </div>
+
+    <div class="hero-controls">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+  <!-- Products Section -->
+<section class="products-section">
+  <div class="container">
+    <h2 class="section-title">Our Products</h2>
+    <div id="products" class="products-grid"> </div>
+  </div>
+</section>
+
+
+  <script src="JS/main.js"> </script>
+</body>
+</html>

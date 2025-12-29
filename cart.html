@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart</title>
+  <link rel="stylesheet" href="style/cart.css">
+</head>
+<body>
+
+ <header class="header">
+  <div class="container header-container">
+    <div class="logo">
+      <i class="fas fa-shopping-bag"></i> Shop
+    </div>
+    <div class="icons">
+      <a href="index.html"><i class="fas fa-arrow-left"></i> Back</a>
+      <a href="index.html" style="margin-left:16px">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-badge">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+  <section class="cart-section container">
+    <h2>Your Cart</h2>
+
+    <div id="empty-message" style="display:none; padding:20px; background:#f8f8f8; border-radius:6px;">
+      Your cart is empty
+    </div>
+
+    <table class="cart-table" id="cart-table" style="display:none;">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Title</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Subtotal</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+
+    <div class="cart-total" id="cart-total" style="display:none; margin-top:20px;">
+      <h3>Total: $<span id="total">0</span></h3>
+      <button class="checkout-btn">Checkout</button>
+    </div>
+  </section>
+
+  <script src="https://use.fontawesome.com/releases/v5.15.4/js/all.js" defer></script>
+  <script src="JS/cart.js"></script>
+</body>
+</html>
